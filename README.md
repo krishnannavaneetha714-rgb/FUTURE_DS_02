@@ -10,8 +10,8 @@
 | Task Number | Task 2 |
 | Task Name | Customer Retention & Churn Analysis |
 | Repository Name | FUTURE_DS_02 |
-| Developed By | YOUR NAME |
-| CIN ID | YOUR CIN ID |
+| Developed By | NAVANEETHA KRISHNAN C |
+| CIN ID  | FIT/NOV26/DS24633 |
 
 ---
 
