@@ -8,7 +8,7 @@
 |---|---|
 | Internship Track | Data Science & Analytics |
 | Task Number | Task 2 |
-| Task Name | Customer Retention & Churn Analysis |
+| Task Name | Customer Retention  |
 | Repository Name | FUTURE_DS_02 |
 | Developed By | NAVANEETHA KRISHNAN C |
 | CIN ID  | FIT/NOV26/DS24633 |
