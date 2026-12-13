@@ -110,7 +110,7 @@ FUTURE_DS_02/
 
 ### 📉 DATA Intelligence
 
-![DATA Intelligence](screenshots/DATA.png)
+![DATA Intelligence](screenshots/churn.png)
 
 ### 🧩 Customer Segmentation
 
