@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+pbixray   # only for: python analysis/analyze.py --from-pbix data/Internship_Task_2_Complete.pbix
